@@ -1,0 +1,67 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: 'Verdana', sans-serif;
+  background: #1B244A;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.board {
+  display: flex;
+  gap: 60px;
+  padding: 40px 60px;
+  background: #1B244A;
+  border-radius: 15px;
+}
+
+.team {
+  text-align: center;
+}
+
+.team-title {
+  color: #EEEEEE;
+  font-size: 40px;
+  margin-bottom: 20px;
+  letter-spacing: 2px;
+}
+
+.score {
+  background: #080001;
+  color: #F94F6D;
+  font-size: 90px;
+  padding: 20px 40px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  font-family: 'Courier New', monospace;
+}
+
+.btn-row {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.btn {
+  background: transparent;
+  color: #9AABD8;
+  border: 2px solid #9AABD8;
+  padding: 10px 14px;
+  font-size: 18px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.btn:hover {
+  background: #9AABD8;
+  color: #1B244A;
+}
+
+
+

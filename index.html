@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Scoreboard</title>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+
+  <body>
+    <main class="board">
+      <section class="team">
+        <h2 class="team-title">HOME</h2>
+        <div class="score" id="home-score">0</div>
+
+        <div class="btn-row">
+          <button class="btn" data-team="home" data-add="1">+1</button>
+          <button class="btn" data-team="home" data-add="2">+2</button>
+          <button class="btn" data-team="home" data-add="3">+3</button>
+        </div>
+      </section>
+
+      <section class="team">
+        <h2 class="team-title">GUEST</h2>
+        <div class="score" id="guest-score">0</div>
+
+        <div class="btn-row">
+          <button class="btn" data-team="guest" data-add="1">+1</button>
+          <button class="btn" data-team="guest" data-add="2">+2</button>
+          <button class="btn" data-team="guest" data-add="3">+3</button>
+        </div>
+      </section>
+    </main>
+
+    <script src="index.js"></script>
+  </body>
+</html>
